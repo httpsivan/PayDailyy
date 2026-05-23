@@ -1,0 +1,1692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayDaily</title>
+    <link rel="icon" type="image/png" href="images/PayDailyLogo.png">
+    <link href="/vendor/@fontsource/plus-jakarta-sans/index.css" rel="stylesheet">
+    <link href="/vendor/@fontsource/plus-jakarta-sans/500.css" rel="stylesheet">
+    <link href="/vendor/@fontsource/plus-jakarta-sans/600.css" rel="stylesheet">
+    <link href="/vendor/@fontsource/plus-jakarta-sans/700.css" rel="stylesheet">
+    <link href="/vendor/@fontsource/plus-jakarta-sans/800.css" rel="stylesheet">
+    <link href="/vendor/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+    <script src="/vendor/chart.js/dist/chart.umd.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===================== VIEW 0: HOME / LANDING ===================== -->
+    <div id="home-view" style="display:flex;">
+        <nav class="home-nav">
+            <div class="home-brand">
+                <img src="images/PayDailyLogo.png" alt="Logo" onerror="this.style.display='none'">
+                <span>PayDaily</span>
+            </div>
+            <div class="home-nav-links">
+                <a href="#features-section">Features</a>
+                <a href="#about-section">About</a>
+                <button class="btn-nav-login" onclick="showView('login')">Sign In</button>
+            </div>
+        </nav>
+
+        <section class="hero-section">
+            <div class="hero-badge"><i class="fa-solid fa-bolt"></i> Web-Based POS & Financial MIS</div>
+            <h1 class="hero-title">Smart Sales.<br><span class="hero-accent">Real-Time</span> Insights.</h1>
+            <p class="hero-sub">PayDaily gives the store a complete digital system — track every sale, monitor
+                stock, and see financial performance every single day.</p>
+            <div class="hero-cta-row">
+                <button class="btn-hero-primary" onclick="showView('login')"><i
+                        class="fa-solid fa-arrow-right-to-bracket"></i> Access System</button>
+                <button class="btn-hero-outline" onclick="scrollToSection('features-section')"><i
+                        class="fa-solid fa-play"></i> See Features</button>
+            </div>
+            <div class="hero-proof">
+                <div class="proof-badge">
+                    <span class="proof-dot"></span>
+                    <span>Works completely offline</span>
+                </div>
+                <div class="proof-trust">
+                    <span class="trust-hint">Built for sari-sari stores across the Philippines</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features-section">
+            <div class="features-header">
+                <span class="section-eyebrow">Core Features</span>
+                <h2 class="section-title">Built for Real Stores</h2>
+            </div>
+            <div class="features-asymmetric">
+                <!-- Primary Feature: POS - Large, dominant -->
+                <div class="feature-primary">
+                    <div class="feature-primary-content">
+                        <div class="feature-badge">Most Used</div>
+                        <h3>Fast Checkout</h3>
+                        <p class="feature-lead">Process any sale in under 30 seconds. No training needed.</p>
+                        <ul class="feature-checks">
+                            <li>One-tap product selection</li>
+                            <li>Instant price calculation</li>
+                            <li>Receipt printing</li>
+                        </ul>
+                    </div>
+                    <div class="feature-primary-visual">
+                        <svg viewBox="0 0 200 160" class="feature-illustration">
+                            <!-- Stylized POS terminal -->
+                            <rect x="20" y="40" width="160" height="100" rx="8" fill="#0082E6" opacity="0.1" />
+                            <rect x="30" y="50" width="140" height="70" rx="4" fill="#FFFFFF" stroke="#0082E6"
+                                stroke-width="2" />
+                            <rect x="40" y="60" width="60" height="8" rx="2" fill="#0F172A" />
+                            <rect x="40" y="75" width="100" height="4" rx="1" fill="#64748B" />
+                            <rect x="40" y="85" width="80" height="4" rx="1" fill="#64748B" />
+                            <rect x="110" y="95" width="50" height="20" rx="4" fill="#0082E6" />
+                            <rect x="120" y="102" width="30" height="6" rx="1" fill="#FFFFFF" />
+                            <rect x="75" y="130" width="50" height="4" rx="2" fill="#0082E6" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Secondary Features: 2x2 Grid -->
+                <div class="feature-secondary inventory-feature">
+                    <div class="feature-icon-ring">
+                        <svg viewBox="0 0 48 48" class="custom-icon">
+                            <rect x="8" y="12" width="14" height="14" rx="2" fill="none" stroke="#10B981"
+                                stroke-width="2.5" />
+                            <rect x="26" y="12" width="14" height="14" rx="2" fill="none" stroke="#10B981"
+                                stroke-width="2.5" opacity="0.4" />
+                            <rect x="8" y="30" width="14" height="14" rx="2" fill="none" stroke="#10B981"
+                                stroke-width="2.5" opacity="0.4" />
+                            <rect x="26" y="30" width="14" height="14" rx="2" fill="none" stroke="#10B981"
+                                stroke-width="2.5" />
+                        </svg>
+                    </div>
+                    <h4>Stock Tracking</h4>
+                    <p>Know what's on your shelves without counting.</p>
+                    <span class="feature-stat">Auto-updates</span>
+                </div>
+
+                <div class="feature-secondary reports-feature">
+                    <div class="feature-icon-ring">
+                        <svg viewBox="0 0 48 48" class="custom-icon">
+                            <rect x="6" y="28" width="8" height="14" rx="1" fill="#F59E0B" />
+                            <rect x="18" y="18" width="8" height="24" rx="1" fill="#F59E0B" opacity="0.7" />
+                            <rect x="30" y="8" width="8" height="34" rx="1" fill="#F59E0B" opacity="0.4" />
+                            <path d="M8 20 L18 12 L26 16 L40 4" fill="none" stroke="#0F172A" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h4>Daily Reports</h4>
+                    <p>See today's sales before you close.</p>
+                    <span class="feature-stat">Real-time</span>
+                </div>
+
+                <div class="feature-secondary security-feature">
+                    <div class="feature-icon-ring">
+                        <svg viewBox="0 0 48 48" class="custom-icon">
+                            <rect x="12" y="20" width="24" height="20" rx="3" fill="none" stroke="#0082E6"
+                                stroke-width="2.5" />
+                            <path d="M16 20 V14 Q16 8 24 8 Q32 8 32 14 V20" fill="none" stroke="#0082E6"
+                                stroke-width="2.5" />
+                            <circle cx="24" cy="30" r="3" fill="#0082E6" />
+                            <path d="M24 30 L24 26" stroke="#0082E6" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h4>Staff & Manager</h4>
+                    <p>Different views for different roles.</p>
+                    <span class="feature-stat">2 roles</span>
+                </div>
+
+                <div class="feature-secondary offline-feature">
+                    <div class="feature-icon-ring">
+                        <svg viewBox="0 0 48 48" class="custom-icon">
+                            <circle cx="24" cy="24" r="16" fill="none" stroke="#0F172A" stroke-width="2.5" />
+                            <path d="M24 12 L24 24 L32 28" fill="none" stroke="#0082E6" stroke-width="2.5"
+                                stroke-linecap="round" />
+                            <path d="M36 12 L44 12 M36 16 L42 16" stroke="#0F172A" stroke-width="2"
+                                stroke-linecap="round" opacity="0.3" />
+                        </svg>
+                    </div>
+                    <h4>Works Offline</h4>
+                    <p>No internet? No problem. Everything saves locally.</p>
+                    <span class="feature-stat">Always on</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about-section">
+            <div class="about-logo-block">
+                <img src="images/PayDailyLogo.png" alt="PayDaily Logo" class="about-logo"
+                    onerror="this.style.display='none'">
+                <div class="about-logo-text">
+                    <h2>PayDaily</h2>
+                    <p class="about-tagline">Pay + Daily</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <h3>The Name</h3>
+                    <p><strong>Pay</strong> — represents the financial and payment side of the system.<br>
+                        <strong>Daily</strong> — reflects the goal: real-time, everyday visibility into the business.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>The Logo</h3>
+                    <p>The logo features a pencil, ruler, and books — representing the school supplies that the
+                        store is known for. The bold "P" stands for PayDaily and the Philippine Peso (₱),
+                        symbolizing the financial core of the system.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="home-footer">
+            <p>© 2025 PayDaily — Fraginal • Navarro • Palmero | BSIT-3 | Web Systems & MIS</p>
+        </footer>
+    </div>
+
+
+    <!-- ===================== VIEW 1: LOGIN ===================== -->
+    <div id="login-view" style="display:none;">
+        <header class="login-header">
+            <div class="login-brand">
+                <img src="images/PayDailyLogo.png" alt="Logo" style="height:36px;border-radius:8px;"
+                    onerror="this.style.display='none'">
+                PayDaily
+            </div>
+            <button class="btn-nav-login"
+                style="background:transparent;border:1px solid var(--border-color);color:var(--text-muted);"
+                onclick="showView('home')"><i class="fa-solid fa-arrow-left"></i> Back to Home</button>
+        </header>
+
+        <main class="login-main">
+            <div class="login-card">
+                <div class="shield-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h1>Secure System Access</h1>
+                <p class="subtitle">Select your role and enter credentials to continue.</p>
+
+                <div id="errorMessage" class="alert alert-error" style="display:none;">
+                    <i class="fa-solid fa-circle-exclamation"></i> Invalid username or password.
+                </div>
+                <div id="successMessage" class="alert alert-success" style="display:none;">
+                    <i class="fa-solid fa-circle-check"></i> Login successful! Redirecting...
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Select Role</label>
+                        <div class="role-grid">
+                            <label>
+                                <input type="radio" name="role" value="manager" checked>
+                                <div class="role-box"><i class="fa-solid fa-store"></i> Manager</div>
+                            </label>
+                            <label>
+                                <input type="radio" name="role" value="staff">
+                                <div class="role-box"><i class="fa-solid fa-id-badge"></i> Staff</div>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Username</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="username" placeholder="Enter username" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-container"><input type="checkbox"> Remember role</label>
+                        <a href="#" class="forgot-link"
+                            onclick="alert('Password reset link sent to registered email.')">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i> Sign In
+                    </button>
+                </form>
+
+                <div class="system-status">
+                    <div class="status-divider">System Status</div>
+                    <div class="status-text">
+                        <div class="status-dot"></div> All systems operational
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="login-footer">© 2025 PayDaily Systems. Authorized personnel only.</footer>
+    </div>
+
+
+    <!-- ===================== VIEW 2: MANAGER DASHBOARD ===================== -->
+    <div id="admin-view" style="display:none;">
+        <!-- Top Navigation Bar -->
+        <header class="admin-topnav">
+            <div class="admin-brand">
+                <img src="images/PayTeodilStore.png" alt="Logo" class="admin-logo" onerror="this.style.display='none'">
+                <span class="admin-brand-text">PayDaily</span>
+                <span class="admin-badge">Manager</span>
+            </div>
+            <nav class="admin-tabs">
+                <button class="admin-tab active" id="tab-dashboard" onclick="switchAdminTab('dashboard')">
+                    <i class="fa-solid fa-border-all"></i> Dashboard
+                </button>
+                <button class="admin-tab" id="tab-inventory" onclick="switchAdminTab('inventory')">
+                    <i class="fa-solid fa-boxes-stacked"></i> Inventory
+                </button>
+                <button class="admin-tab" id="tab-transactions" onclick="switchAdminTab('transactions')">
+                    <i class="fa-solid fa-file-invoice-dollar"></i> Transactions
+                </button>
+                <button class="admin-tab" id="tab-reports" onclick="switchAdminTab('reports')">
+                    <i class="fa-solid fa-chart-pie"></i> Reports
+                </button>
+                <button class="admin-tab tab-highlight" id="tab-clearance" onclick="switchAdminTab('clearance')">
+                    <i class="fa-solid fa-tags"></i> Clearance
+                </button>
+                <button class="admin-tab" id="tab-users" onclick="switchAdminTab('users')">
+                    <i class="fa-solid fa-users-gear"></i> Staff
+                </button>
+            </nav>
+            <div class="admin-actions">
+                <button class="admin-action-btn" onclick="showView('sitemap')" title="Site Map">
+                    <i class="fa-solid fa-sitemap"></i>
+                </button>
+                <button class="admin-action-btn" onclick="openSettings()" title="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+                <div class="admin-user">
+                    <span id="admin-user-name">Store Manager</span>
+                    <button class="admin-logout" onclick="handleLogout()" title="Log Out">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-area">
+
+            <!-- DASHBOARD -->
+            <main class="main-content" id="dashboard-content">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Dashboard</h1>
+                        <p>Welcome back — here's what's happening today.</p>
+                    </div>
+                    <div class="topbar-actions">
+                        <div class="search-bar" style="position:relative;">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="dashSearch" placeholder="Search..."
+                                onkeyup="handleDashSearch(this.value)" autocomplete="off">
+                            <div id="searchDropdown" class="search-dropdown" style="display:none;"></div>
+                        </div>
+                        <button class="icon-btn" onclick="toggleDarkMode()"><i class="fa-solid fa-moon"></i></button>
+                        <div style="position:relative;">
+                            <button class="icon-btn" onclick="toggleNotifications()" id="notifBtn"><i
+                                    class="fa-regular fa-bell"></i><span class="notification-badge"></span></button>
+                            <div id="notifPanel" class="notif-panel" style="display:none;">
+                                <div class="notif-header"><strong>Notifications</strong><button
+                                        onclick="clearNotifications()"
+                                        style="background:none;border:none;color:var(--primary-blue);cursor:pointer;font-size:0.8rem;">Clear
+                                        all</button></div>
+                                <div id="dynamic-notifications">
+                                    <div class="notif-item unread"
+                                        onclick="switchAdminTab('inventory');document.getElementById('invStatusFilter').value='Low Stock';filterInventory();toggleNotifications();">
+                                        <i class="fa-solid fa-triangle-exclamation" style="color:#F59E0B;"></i>
+                                        <div><strong>Low Stock: Ruler 30cm</strong><br><span>Only 8 units left</span>
+                                        </div>
+                                    </div>
+                                    <div class="notif-item unread"
+                                        onclick="switchAdminTab('inventory');document.getElementById('invStatusFilter').value='Low Stock';filterInventory();toggleNotifications();">
+                                        <i class="fa-solid fa-triangle-exclamation" style="color:#F59E0B;"></i>
+                                        <div><strong>Low Stock: Sling Bag</strong><br><span>Only 5 units left</span>
+                                        </div>
+                                    </div>
+                                    <div class="notif-item unread"
+                                        onclick="switchAdminTab('inventory');document.getElementById('invStatusFilter').value='Out of Stock';filterInventory();toggleNotifications();">
+                                        <i class="fa-solid fa-circle-xmark" style="color:#EF4444;"></i>
+                                        <div><strong>Out of Stock: Lavender Perfume</strong><br><span>Restock
+                                                needed</span></div>
+                                    </div>
+                                </div>
+                                <div class="notif-item" onclick="switchAdminTab('transactions');toggleNotifications();">
+                                    <i class="fa-solid fa-receipt" style="color:#10B981;"></i>
+                                    <div><strong>New sale completed</strong><br><span>TXN-00058 — ₱150.00</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <section class="kpi-grid bolder-kpi">
+                    <!-- Sales Card -->
+                    <div class="kpi-card kpi-sales">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="8" y="20" width="48" height="36" rx="4" fill="#E5F3FF" stroke="#0082E6"
+                                    stroke-width="2" />
+                                <rect x="16" y="28" width="32" height="4" rx="1" fill="#0082E6" />
+                                <rect x="16" y="36" width="24" height="4" rx="1" fill="#0082E6" opacity="0.6" />
+                                <rect x="16" y="44" width="28" height="4" rx="1" fill="#0082E6" opacity="0.3" />
+                                <text x="32" y="16" text-anchor="middle" font-size="14" font-weight="700"
+                                    fill="#0F172A">₱</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Today's Sales</span>
+                                <span class="kpi-trend" id="salesTrend" style="display:none;">+0%</span>
+                            </div>
+                            <div class="kpi-number" id="todaySales">₱0.00</div>
+                            <div class="kpi-sub">vs yesterday</div>
+                        </div>
+                    </div>
+
+                    <!-- Transactions Card -->
+                    <div class="kpi-card kpi-transactions">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="8" width="40" height="48" rx="4" fill="#D1FAE5" stroke="#10B981"
+                                    stroke-width="2" />
+                                <line x1="20" y1="20" x2="44" y2="20" stroke="#10B981" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="20" y1="28" x2="40" y2="28" stroke="#10B981" stroke-width="2"
+                                    stroke-linecap="round" opacity="0.6" />
+                                <line x1="20" y1="36" x2="36" y2="36" stroke="#10B981" stroke-width="2"
+                                    stroke-linecap="round" opacity="0.4" />
+                                <circle cx="44" cy="44" r="8" fill="#10B981" />
+                                <text x="44" y="48" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="white">#</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Transactions</span>
+                                <span class="kpi-trend" id="txnTrend" style="display:none;">+0%</span>
+                            </div>
+                            <div class="kpi-number" id="todayTxns">0</div>
+                            <div class="kpi-sub">sales completed</div>
+                        </div>
+                    </div>
+
+                    <!-- Low Stock Card -->
+                    <div class="kpi-card kpi-alerts" style="cursor:pointer;"
+                        onclick="switchAdminTab('inventory'); document.getElementById('invStatusFilter').value='Low Stock'; filterInventory(); showToast('Showing low stock items')">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="14" y="8" width="36" height="44" rx="3" fill="#FEF3C7" stroke="#F59E0B"
+                                    stroke-width="2" />
+                                <rect x="20" y="16" width="24" height="6" rx="1" fill="#F59E0B" opacity="0.3" />
+                                <rect x="20" y="26" width="18" height="4" rx="1" fill="#F59E0B" opacity="0.5" />
+                                <circle cx="32" cy="40" r="10" fill="#F59E0B" />
+                                <text x="32" y="44" text-anchor="middle" font-size="14" font-weight="700"
+                                    fill="white">!</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Low Stock</span>
+                                <span class="kpi-action">View →</span>
+                            </div>
+                            <div class="kpi-number" id="lowStockCount">3</div>
+                            <div class="kpi-sub">items need restock</div>
+                        </div>
+                    </div>
+                </section>
+                <section class="dashboard-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Sales Overview</h3>
+                            <select id="salesPeriodSelect"
+                                style="border:none;background:var(--muted-bg);color:var(--text-main);padding:0.5rem;border-radius:6px;outline:none;cursor:pointer;"
+                                onchange="changeSalesPeriod(this.value)">
+                                <option value="week">Last 7 Days</option>
+                                <option value="month">This Month</option>
+                            </select>
+                        </div>
+                        <div class="chart-container"><canvas id="salesChart"></canvas></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Best Selling Products</h3>
+                            <a class="card-action" onclick="switchAdminTab('inventory')">View All</a>
+                        </div>
+                        <div class="product-list bolder-products">
+                            <div class="product-item">
+                                <div class="product-icon product-icon-pen">
+                                    <svg viewBox="0 0 48 48">
+                                        <rect x="12" y="6" width="24" height="8" rx="2" fill="#DBEAFE" stroke="#0082E6"
+                                            stroke-width="2" />
+                                        <rect x="16" y="14" width="16" height="28" rx="2" fill="#FFFFFF"
+                                            stroke="#0082E6" stroke-width="2" />
+                                        <line x1="20" y1="20" x2="28" y2="20" stroke="#0082E6" stroke-width="2" />
+                                        <line x1="20" y1="26" x2="28" y2="26" stroke="#0082E6" stroke-width="2" />
+                                    </svg>
+                                </div>
+                                <div class="product-details">
+                                    <div class="product-name">Ballpen Set (12pcs)</div>
+                                    <div class="product-sales">34 sold today</div>
+                                </div>
+                                <div class="product-revenue">₱510.00</div>
+                            </div>
+                            <div class="product-item">
+                                <div class="product-icon product-icon-book">
+                                    <svg viewBox="0 0 48 48">
+                                        <rect x="10" y="4" width="28" height="40" rx="3" fill="#FEF3C7" stroke="#F59E0B"
+                                            stroke-width="2" />
+                                        <line x1="24" y1="4" x2="24" y2="44" stroke="#F59E0B" stroke-width="2" />
+                                        <line x1="16" y1="12" x2="20" y2="12" stroke="#F59E0B" stroke-width="2" />
+                                        <line x1="16" y1="20" x2="20" y2="20" stroke="#F59E0B" stroke-width="2" />
+                                        <line x1="16" y1="28" x2="20" y2="28" stroke="#F59E0B" stroke-width="2" />
+                                    </svg>
+                                </div>
+                                <div class="product-details">
+                                    <div class="product-name">Notebook A4 (80 leaves)</div>
+                                    <div class="product-sales">28 sold today</div>
+                                </div>
+                                <div class="product-revenue">₱700.00</div>
+                            </div>
+                            <div class="product-item">
+                                <div class="product-icon product-icon-spray">
+                                    <svg viewBox="0 0 48 48">
+                                        <rect x="18" y="8" width="12" height="20" rx="2" fill="#E5F3FF" stroke="#0082E6"
+                                            stroke-width="2" />
+                                        <rect x="20" y="28" width="8" height="12" rx="1" fill="#FFFFFF" stroke="#0082E6"
+                                            stroke-width="2" />
+                                        <circle cx="24" cy="16" r="3" fill="#0082E6" />
+                                        <path d="M28 12 L32 8" stroke="#0082E6" stroke-width="2"
+                                            stroke-linecap="round" />
+                                        <path d="M28 20 L32 24" stroke="#0082E6" stroke-width="2"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <div class="product-details">
+                                    <div class="product-name">Cologne Spray 100ml</div>
+                                    <div class="product-sales">12 sold today</div>
+                                </div>
+                                <div class="product-revenue">₱1,800.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="card">
+                    <div class="card-header" style="margin-bottom:0;">
+                        <h3 class="card-title">Recent Transactions</h3>
+                        <button class="btn-primary" onclick="switchAdminTab('transactions')">View All</button>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Cashier</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dashRecentTxnBody">
+                        </tbody>
+                    </table>
+                </section>
+            </main>
+
+            <!-- INVENTORY (INPUT PAGE) -->
+            <main class="main-content" id="inventory-content" style="display:none;">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Inventory Management</h1>
+                        <p>Add, edit, and monitor all products and stock levels.</p>
+                    </div>
+                    <div class="topbar-actions">
+                        <button class="btn-primary" onclick="openAddProductModal()"><i class="fa-solid fa-plus"></i> Add
+                            New Product</button>
+                    </div>
+                </header>
+
+                <div class="inventory-filters">
+                    <div class="filter-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+                            id="invSearch" placeholder="Search products..." onkeyup="filterInventory()"></div>
+                    <select class="filter-select" id="invCatFilter" onchange="filterInventory()">
+                        <option value="">All Categories</option>
+                        <option>School Supplies</option>
+                        <option>Bags</option>
+                        <option>Perfumes & Colognes</option>
+                        <option>Hardware</option>
+                    </select>
+                    <select class="filter-select" id="invStatusFilter" onchange="filterInventory()">
+                        <option value="">All Status</option>
+                        <option>In Stock</option>
+                        <option>Low Stock</option>
+                        <option>Out of Stock</option>
+                    </select>
+                </div>
+                <section class="kpi-grid bolder-kpi inventory-kpi">
+                    <div class="kpi-card kpi-sales">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="16" width="40" height="32" rx="4" fill="#E5F3FF" stroke="#0082E6"
+                                    stroke-width="2" />
+                                <rect x="18" y="22" width="20" height="4" rx="1" fill="#0082E6" />
+                                <rect x="18" y="30" width="28" height="4" rx="1" fill="#0082E6" opacity="0.6" />
+                                <rect x="18" y="38" width="24" height="4" rx="1" fill="#0082E6" opacity="0.4" />
+                                <text x="52" y="30" text-anchor="middle" font-size="12" font-weight="700"
+                                    fill="#0082E6">#</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Total Products</span>
+                            </div>
+                            <div class="kpi-number" id="inv-total">18</div>
+                            <div class="kpi-sub">in catalog</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-alerts">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="16" y="12" width="32" height="40" rx="3" fill="#FEF3C7" stroke="#F59E0B"
+                                    stroke-width="2" />
+                                <rect x="22" y="18" width="20" height="3" rx="1" fill="#F59E0B" opacity="0.3" />
+                                <rect x="22" y="26" width="16" height="2" rx="1" fill="#F59E0B" opacity="0.5" />
+                                <circle cx="32" cy="38" r="6" fill="#F59E0B" />
+                                <text x="32" y="41" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="white">!</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Low Stock</span>
+                                <span class="kpi-action">View →</span>
+                            </div>
+                            <div class="kpi-number text-orange" id="inv-low-stock">3</div>
+                            <div class="kpi-sub">need reorder</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="20" width="40" height="28" rx="3" fill="#FEE2E2" stroke="#EF4444"
+                                    stroke-width="2" />
+                                <line x1="20" y1="28" x2="44" y2="28" stroke="#EF4444" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="20" y1="34" x2="36" y2="34" stroke="#EF4444" stroke-width="2"
+                                    stroke-linecap="round" opacity="0.6" />
+                                <circle cx="46" cy="22" r="8" fill="#EF4444" />
+                                <text x="46" y="26" text-anchor="middle" font-size="12" font-weight="700"
+                                    fill="white">0</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Out of Stock</span>
+                            </div>
+                            <div class="kpi-number text-red" id="inv-out-of-stock">1</div>
+                            <div class="kpi-sub">unavailable</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions" style="border-left-color:#10B981;">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="32" r="24" fill="#D1FAE5" stroke="#10B981" stroke-width="2" />
+                                <text x="32" y="28" text-anchor="middle" font-size="16" font-weight="700"
+                                    fill="#10B981">₱</text>
+                                <path d="M20 40 Q32 48 44 40" stroke="#10B981" stroke-width="2" stroke-linecap="round"
+                                    fill="none" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Inventory Value</span>
+                            </div>
+                            <div class="kpi-number text-green" id="inv-value">₱28,450</div>
+                            <div class="kpi-sub">total worth</div>
+                        </div>
+                    </div>
+                </section>
+                <section class="card" style="padding:0;">
+                    <div style="padding:0 1.5rem;">
+                        <table id="inventoryTable">
+                            <thead>
+                                <tr>
+                                    <th>Product Name</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                    <th>Status</th>
+                                    <th style="text-align:right;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inventoryBody">
+                                <!-- Dynamic rows are loaded from the database -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <!-- TRANSACTIONS (PROCESS PAGE) -->
+            <main class="main-content" id="transactions-content" style="display:none;">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Transactions History</h1>
+                        <p>Complete record of all store sales.</p>
+                    </div>
+<div class="topbar-actions">
+<div class="search-bar"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+placeholder="Search by Order ID..."></div>
+<button class="btn-primary"
+style="background:var(--card-bg);color:var(--text-main);border:1px solid var(--border-color);"
+onclick="showExportModal()"><i class="fa-solid fa-download"></i> Export</button>
+</div>
+</header>
+
+                <section class="kpi-grid bolder-kpi" style="grid-template-columns:repeat(3,1fr); margin-bottom:1rem;">
+                    <div class="kpi-card kpi-sales">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="20" width="40" height="28" rx="3" fill="#E5F3FF" stroke="#0082E6"
+                                    stroke-width="2" />
+                                <circle cx="24" cy="34" r="6" fill="#0082E6" />
+                                <text x="24" y="38" text-anchor="middle" font-size="8" font-weight="700"
+                                    fill="white">₱</text>
+                                <rect x="34" y="28" width="14" height="2" rx="1" fill="#0082E6" opacity="0.4" />
+                                <rect x="34" y="32" width="10" height="2" rx="1" fill="#0082E6" opacity="0.6" />
+                                <rect x="34" y="36" width="12" height="2" rx="1" fill="#0082E6" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Today's Sales</span>
+                            </div>
+                            <div class="kpi-number" id="txnTodaySales">₱0.00</div>
+                            <div class="kpi-sub">revenue</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="14" y="12" width="36" height="40" rx="4" fill="#D1FAE5" stroke="#10B981"
+                                    stroke-width="2" />
+                                <line x1="20" y1="22" x2="44" y2="22" stroke="#10B981" stroke-width="2" />
+                                <line x1="20" y1="30" x2="38" y2="30" stroke="#10B981" stroke-width="2" opacity="0.6" />
+                                <line x1="20" y1="38" x2="34" y2="38" stroke="#10B981" stroke-width="2" opacity="0.4" />
+                                <circle cx="44" cy="44" r="6" fill="#10B981" />
+                                <text x="44" y="47" text-anchor="middle" font-size="8" font-weight="700"
+                                    fill="white">#</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Transactions</span>
+                            </div>
+                            <div class="kpi-number" id="txnTodayCount">0</div>
+                            <div class="kpi-sub">today</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-alerts" style="cursor:pointer;" onclick="switchAdminTab('reports')">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="32" r="20" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+                                <path d="M32 22 L32 36" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+                                <circle cx="32" cy="42" r="3" fill="#F59E0B" />
+                                <path d="M48 16 L52 12 M52 20 L48 16" stroke="#F59E0B" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Need Reports?</span>
+                                <span class="kpi-action">View →</span>
+                            </div>
+                            <div class="kpi-number" style="font-size:1rem; color:var(--text-muted);">Go to Reports</div>
+                            <div class="kpi-sub">for detailed analytics</div>
+                        </div>
+                    </div>
+                </section>
+                <section class="card" style="padding:0;">
+                    <div style="padding:0 1.5rem;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Cashier</th>
+                                    <th>Date & Time</th>
+                                    <th>Items</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="transactionsBody">
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <!-- SALES REPORTS (OUTPUT PAGE) -->
+            <main class="main-content" id="reports-content" style="display:none;">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Sales Reports & Analytics</h1>
+                        <p>Financial performance overview for PayDaily.</p>
+                    </div>
+<div class="topbar-actions">
+<select id="reportsPeriodSelect"
+style="border:1px solid var(--border-color);background:var(--card-bg);color:var(--text-main);padding:0.5rem 1rem;border-radius:8px;outline:none;cursor:pointer;"
+onchange="changeReportsPeriod(this.value)">
+<option value="today">Today (Daily)</option>
+<option value="week">This Week</option>
+<option value="month" selected>This Month</option>
+<option value="lastmonth">Last Month</option>
+<option value="threeMonths">Last 3 Months</option>
+</select>
+<button class="btn-primary" onclick="showExportModal('reports')"><i class="fa-solid fa-file-csv"></i>
+Export Data (CSV)</button>
+</div>
+</header>
+
+                <section class="kpi-grid bolder-kpi reports-kpi" style="grid-template-columns:repeat(4,1fr);">
+                    <div class="kpi-card kpi-sales">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="8" y="32" width="12" height="24" rx="2" fill="#0082E6" />
+                                <rect x="26" y="20" width="12" height="36" rx="2" fill="#0082E6" opacity="0.7" />
+                                <rect x="44" y="8" width="12" height="48" rx="2" fill="#0082E6" opacity="0.4" />
+                                <path d="M16 24 L28 12 L40 18 L56 6" stroke="#0F172A" stroke-width="2"
+                                    stroke-linecap="round" fill="none" />
+                                <text x="32" y="62" text-anchor="middle" font-size="10" font-weight="600"
+                                    fill="#0082E6">REVENUE</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Revenue</span>
+                                <span class="kpi-trend" id="revenueTrend" style="display:none;">+0%</span>
+                            </div>
+                            <div class="kpi-number" id="report-revenue">₱0</div>
+                            <div class="kpi-sub">this period</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="12" width="40" height="40" rx="4" fill="#D1FAE5" stroke="#10B981"
+                                    stroke-width="2" />
+                                <rect x="18" y="20" width="28" height="4" rx="1" fill="#10B981" />
+                                <rect x="18" y="28" width="20" height="2" rx="1" fill="#10B981" opacity="0.6" />
+                                <rect x="18" y="34" width="24" height="2" rx="1" fill="#10B981" opacity="0.4" />
+                                <circle cx="44" cy="44" r="8" fill="#10B981" />
+                                <text x="44" y="48" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="white">#</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Transactions</span>
+                                <span class="kpi-trend" id="txnCountTrend" style="display:none;">+0%</span>
+                            </div>
+                            <div class="kpi-number" id="report-txn">0</div>
+                            <div class="kpi-sub">sales completed</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions" style="border-left-color:#9333EA;">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="32" r="20" fill="#F3E8FF" stroke="#9333EA" stroke-width="2" />
+                                <text x="32" y="28" text-anchor="middle" font-size="14" font-weight="700"
+                                    fill="#9333EA">₱</text>
+                                <path d="M24 36 L32 44 L40 36" stroke="#9333EA" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" fill="none" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Avg Order</span>
+                            </div>
+                            <div class="kpi-number" id="report-avg" style="color:#9333EA;">₱0.00</div>
+                            <div class="kpi-sub">per transaction</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-alerts">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="16" y="8" width="32" height="48" rx="3" fill="#FEF3C7" stroke="#F59E0B"
+                                    stroke-width="2" />
+                                <rect x="22" y="16" width="20" height="4" rx="1" fill="#F59E0B" opacity="0.4" />
+                                <rect x="22" y="24" width="14" height="3" rx="1" fill="#F59E0B" opacity="0.6" />
+                                <circle cx="32" cy="40" r="8" fill="#F59E0B" />
+                                <text x="32" y="44" text-anchor="middle" font-size="12" font-weight="700"
+                                    fill="white">★</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Top Category</span>
+                            </div>
+                            <div class="kpi-number" id="report-top-cat" style="font-size:1.1rem;">None</div>
+                            <div class="kpi-sub">best performer</div>
+                        </div>
+                    </div>
+                </section>
+                <section class="dashboard-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Monthly Sales Trend</h3>
+                        </div>
+                        <div class="chart-container"><canvas id="reportsChart"></canvas></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Sales by Category</h3>
+                        </div>
+                        <div class="chart-container" style="height:220px;"><canvas id="categoryChart"></canvas></div>
+                    </div>
+                </section>
+                <section class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Product Performance Report</h3>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Units Sold</th>
+                                <th>Revenue</th>
+                                <th>Performance</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reportsBody">
+                        </tbody>
+                    </table>
+                </section>
+            </main>
+
+            <!-- CLEARANCE SALE (PROMOTIONAL FEATURE) -->
+            <main class="main-content" id="clearance-content" style="display:none;">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Clearance Sale Management</h1>
+                        <p>Select slow-moving items and apply discounts to push inventory.</p>
+                    </div>
+                    <div class="topbar-actions">
+                        <div style="display:flex; align-items:center; gap:0.5rem; margin-right: 1rem;">
+                            <label class="switch"><input type="checkbox" id="clearanceFeatureToggle" checked
+                                    onchange="toggleClearanceFeature(this.checked)"><span class="slider"></span></label>
+                            <strong>Show in POS</strong>
+                        </div>
+                        <button class="btn-primary" onclick="forceClearanceScan()"><i class="fa-solid fa-rotate"></i>
+                            Refresh List</button>
+                    </div>
+                </header>
+
+
+                <section class="kpi-grid bolder-kpi" style="grid-template-columns:repeat(3,1fr);">
+                    <div class="kpi-card kpi-alerts">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="32" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+                                <path d="M32 20 L32 36" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+                                <circle cx="32" cy="44" r="3" fill="#F59E0B" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Slow Moving</span>
+                            </div>
+                            <div class="kpi-number" id="clearanceSlowCount">0</div>
+                            <div class="kpi-sub">items detected</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="12" y="16" width="40" height="32" rx="4" fill="#D1FAE5" stroke="#10B981"
+                                    stroke-width="2" />
+                                <path d="M22 32 L30 40 L42 24" stroke="#10B981" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" fill="none" />
+                                <text x="32" y="12" text-anchor="middle" font-size="12" font-weight="700"
+                                    fill="#10B981">%</text>
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">On Clearance</span>
+                            </div>
+                            <div class="kpi-number" id="clearanceActiveCount">0</div>
+                            <div class="kpi-sub">active discounts</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-sales">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <rect x="8" y="36" width="12" height="20" rx="2" fill="#0082E6" />
+                                <rect x="26" y="24" width="12" height="32" rx="2" fill="#0082E6" opacity="0.7" />
+                                <rect x="44" y="12" width="12" height="44" rx="2" fill="#0082E6" opacity="0.4" />
+                                <path d="M16 28 L28 16 L40 20 L56 8" stroke="#0F172A" stroke-width="2"
+                                    stroke-linecap="round" fill="none" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Est. Weekly Volume</span>
+                            </div>
+                            <div class="kpi-number" id="clearanceVolumeStatus" style="font-size:1.25rem;">—</div>
+                            <div class="kpi-sub">sales activity</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bulk Actions Bar -->
+                <section class="card" style="margin-bottom:1rem; padding:1rem 1.5rem;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; gap:1rem;">
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <label
+                                style="display:flex; align-items:center; gap:0.5rem; cursor:pointer; font-size:0.9rem; font-weight:500;">
+                                <input type="checkbox" id="selectAllClearance"
+                                    onchange="toggleSelectAllClearance(this.checked)">
+                                Select All
+                            </label>
+                            <span id="selectedCount" style="font-size:0.85rem; color:var(--text-muted);">0
+                                selected</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:0.75rem;">
+                            <select id="bulkDiscount"
+                                style="padding:0.5rem 1rem; border-radius:6px; border:1px solid var(--border-color); font-size:0.9rem;">
+                                <option value="">Apply Discount...</option>
+                                <option value="10">10% Off</option>
+                                <option value="20">20% Off</option>
+                                <option value="30">30% Off</option>
+                                <option value="50">50% Off</option>
+                            </select>
+                            <button class="btn-primary" onclick="applyBulkDiscount()" style="white-space:nowrap;">Apply
+                                to Selected</button>
+                            <button class="btn-outline" onclick="removeSelectedFromClearance()"
+                                style="border:1px solid var(--danger-red); color:var(--danger-red); background:transparent; padding:0.5rem 1rem; border-radius:6px; cursor:pointer;">Remove</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="card" style="padding:0;">
+                    <div style="padding:0 1.5rem;">
+                        <table class="clearance-table">
+                            <thead>
+                                <tr>
+                                    <th style="width:40px;"><input type="checkbox" id="headerSelectAll"
+                                            onchange="toggleSelectAllClearance(this.checked)"></th>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Trigger</th>
+                                    <th>Current Price</th>
+                                    <th>Discount</th>
+                                    <th>Final Price</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="clearanceBody">
+                                <!-- Populated by js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <!-- USER MANAGEMENT (ADDITIONAL PAGE) -->
+            <main class="main-content" id="users-content" style="display:none;">
+                <header class="topbar">
+                    <div class="page-title">
+                        <h1>Staff Management</h1>
+                        <p>Manage team accounts and access permissions.</p>
+                    </div>
+                    <div class="topbar-actions">
+                        <button class="btn-primary" onclick="openAddUserModal()"><i class="fa-solid fa-plus"></i> Add
+                            Staff</button>
+                    </div>
+                </header>
+
+
+                <!-- Staff Stats -->
+                <section class="kpi-grid bolder-kpi" style="grid-template-columns:repeat(3,1fr); margin-bottom:1rem;">
+                    <div class="kpi-card kpi-sales" style="border-left-color:#9333EA;">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="24" r="14" fill="#EDE9FE" stroke="#9333EA" stroke-width="2" />
+                                <text x="32" y="30" text-anchor="middle" font-size="18" font-weight="700"
+                                    fill="#9333EA">M</text>
+                                <path d="M16 44 Q32 52 48 44" stroke="#9333EA" stroke-width="2" stroke-linecap="round"
+                                    fill="none" />
+                                <rect x="20" y="50" width="24" height="6" rx="2" fill="#9333EA" opacity="0.3" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Managers</span>
+                            </div>
+                            <div class="kpi-number" id="kpi-manager-count" style="color:#9333EA;">0</div>
+                            <div class="kpi-sub">full access</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-transactions" style="border-left-color:#10B981;">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="24" r="14" fill="#D1FAE5" stroke="#10B981" stroke-width="2" />
+                                <text x="32" y="30" text-anchor="middle" font-size="18" font-weight="700"
+                                    fill="#10B981">S</text>
+                                <path d="M16 44 Q32 52 48 44" stroke="#10B981" stroke-width="2" stroke-linecap="round"
+                                    fill="none" />
+                                <rect x="20" y="50" width="24" height="6" rx="2" fill="#10B981" opacity="0.3" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Staff</span>
+                            </div>
+                            <div class="kpi-number" id="kpi-staff-count" style="color:#10B981;">0</div>
+                            <div class="kpi-sub">POS only</div>
+                        </div>
+                    </div>
+                    <div class="kpi-card kpi-alerts" style="border-left-color:#F59E0B;">
+                        <div class="kpi-visual">
+                            <svg viewBox="0 0 64 64" class="kpi-illustration">
+                                <circle cx="32" cy="32" r="20" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+                                <circle cx="24" cy="28" r="4" fill="#F59E0B" />
+                                <circle cx="40" cy="28" r="4" fill="#F59E0B" />
+                                <path d="M26 40 Q32 46 38 40" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"
+                                    fill="none" />
+                            </svg>
+                        </div>
+                        <div class="kpi-content">
+                            <div class="kpi-header-row">
+                                <span class="kpi-label">Active Users</span>
+                            </div>
+                            <div class="kpi-number" id="kpi-active-count" style="color:#F59E0B;">0</div>
+                            <div class="kpi-sub">accounts enabled</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Staff Cards (dynamically populated) -->
+                <section class="staff-grid" id="staffGrid">
+                    <!-- Rendered by renderUsersTable() -->
+                </section>
+            </main>
+
+        </div>
+    </div>
+
+
+    <!-- ===================== VIEW 3: STAFF POS ===================== -->
+    <div id="pos-view" style="display:none;">
+        <header class="pos-header">
+            <div class="login-brand" style="font-size:1.1rem;">
+                <img src="images/PayTeodilStore.png" alt="Logo"
+                    style="height:28px;border-radius:6px;margin-right:0.5rem;" onerror="this.style.display='none'">
+                PAY DAILY — POS
+            </div>
+            <div class="pos-header-right">
+                <div class="pos-time"><i class="fa-regular fa-clock"></i> <span id="clock">--:--</span></div>
+                <div class="pos-user">
+                    <div class="pos-user-avatar">JD</div><span id="pos-user-name">Jane Doe</span>
+                </div>
+                <button class="icon-btn" style="border:none;background:transparent;color:var(--text-muted);"
+                    onclick="openSettings()"><i class="fa-solid fa-gear"></i></button>
+                <button class="icon-btn" style="border:none;background:transparent;color:var(--danger-red);"
+                    onclick="handleLogout()"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+            </div>
+        </header>
+
+        <div id="pos-clearance-alert" class="pos-clearance-alert" style="display:none;">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" /><text x="12" y="16"
+                    text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">%</text>
+            </svg>
+            <div class="alert-content">
+                <strong>Sale Items Available!</strong>
+                <span>Tap the <span class="pill-ref">Clearance</span> category to see discounted items.</span>
+            </div>
+            <button class="alert-close" onclick="this.parentElement.style.display='none'">×</button>
+        </div>
+        <div class="pos-main-wrapper">
+            <div class="pos-products-area">
+                <div class="pos-search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="posSearchInput" placeholder="Search products by name..."
+                        onkeyup="searchProducts(this.value)">
+                </div>
+                <div class="pos-categories bolder-categories" id="posCategoryContainer">
+                    <!-- Dynamic categories will be rendered here by JavaScript -->
+                    <div class="category-pill active" onclick="filterProducts('All Items',this)">
+                        <svg viewBox="0 0 16 16" width="14" height="14">
+                            <rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor" opacity="0.6" />
+                            <rect x="9" y="2" width="5" height="5" rx="1" fill="currentColor" />
+                            <rect x="2" y="9" width="5" height="5" rx="1" fill="currentColor" />
+                            <rect x="9" y="9" width="5" height="5" rx="1" fill="currentColor" opacity="0.6" />
+                        </svg> All Items
+                    </div>
+                    <div class="category-pill clearance-pill" style="display:none;" onclick="filterProducts('Clearance',this)">
+                        <svg viewBox="0 0 16 16" width="14" height="14">
+                            <circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2" />
+                            <text x="8" y="11" text-anchor="middle" font-size="8" font-weight="700" fill="currentColor">%</text>
+                        </svg> Clearance
+                    </div>
+                </div>
+                <div class="pos-grid" id="productGrid"></div>
+            </div>
+            <div class="pos-cart-area">
+                <div class="cart-header">
+                    <h2>Current Order</h2>
+                    <button class="cart-clear-btn" onclick="clearCart()"><i
+                            class="fa-regular fa-trash-can"></i></button>
+                </div>
+                <div class="cart-items-container" id="cartContainer">
+                    <div class="empty-cart-msg bolder-empty-cart">
+                        <svg viewBox="0 0 80 80" class="cart-empty-icon">
+                            <rect x="20" y="30" width="40" height="32" rx="4" fill="#E5F3FF" stroke="#0082E6"
+                                stroke-width="2" opacity="0.3" />
+                            <path d="M24 30 L28 18 L52 18 L56 30" fill="none" stroke="#0082E6" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+                            <circle cx="35" cy="52" r="4" fill="#0082E6" opacity="0.4" />
+                            <circle cx="45" cy="52" r="4" fill="#0082E6" opacity="0.4" />
+                            <path d="M32 24 L36 12 L44 12 L48 24" fill="none" stroke="#0082E6" stroke-width="2"
+                                stroke-linecap="round" opacity="0.3" />
+                        </svg>
+                        <span class="empty-title">Your cart is empty</span>
+                        <span class="empty-hint">Tap products to add items</span>
+                    </div>
+                </div>
+                <div class="cart-summary">
+                    <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">₱0.00</span></div>
+                    <div class="summary-row total"><span>Total</span><span id="cartTotal"
+                            style="color:var(--primary-blue);">₱0.00</span></div>
+
+                    <!-- CASH INPUT SECTION -->
+                    <div class="cash-input-section">
+                        <div class="cash-input-row">
+                            <label class="cash-label"><i class="fa-solid fa-money-bill-wave"></i> Cash Received</label>
+                            <div class="cash-input-wrapper">
+                                <span class="cash-peso">₱</span>
+                                <input type="number" id="cashInput" placeholder="0.00" min="0" step="0.01"
+                                    oninput="calculateChange()">
+                            </div>
+                        </div>
+                        <div class="quick-cash-row">
+                            <button class="quick-cash-btn" onclick="setQuickCash(20)">₱20</button>
+                            <button class="quick-cash-btn" onclick="setQuickCash(50)">₱50</button>
+                            <button class="quick-cash-btn" onclick="setQuickCash(100)">₱100</button>
+                            <button class="quick-cash-btn" onclick="setQuickCash(200)">₱200</button>
+                            <button class="quick-cash-btn" onclick="setQuickCash(500)">₱500</button>
+                            <button class="quick-cash-btn" onclick="setQuickCash(1000)">₱1000</button>
+                        </div>
+                        <div class="change-display" id="changeDisplay" style="display:none;">
+                            <span class="change-label">Change</span>
+                            <span class="change-amount" id="changeAmount">₱0.00</span>
+                        </div>
+                        <div class="insufficient-funds" id="insufficientFunds" style="display:none;">
+                            <i class="fa-solid fa-circle-exclamation"></i> Insufficient cash amount
+                        </div>
+                    </div>
+
+                    <div class="cart-actions">
+                        <button class="btn-checkout" onclick="completeSale()">Complete Sale <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===================== VIEW 4: SETTINGS ===================== -->
+    <div id="settings-view" style="display:none;">
+        <div class="settings-container">
+            <div class="settings-header-polished">
+                <button class="btn-outline" onclick="closeSettings()"><i class="fa-solid fa-arrow-left"></i>
+                    Back</button>
+                <h1>System Settings</h1>
+            </div>
+
+            <!-- Store Information -->
+            <div class="settings-section-row">
+                <div class="settings-info">
+                    <h3>Store Information</h3>
+                    <p>Manage your business profile, location, and the name that appears on your receipts.</p>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-inner">
+                        <div class="settings-form-grid">
+                            <div class="form-group" style="grid-column: span 2;">
+                                <label>Store Name</label>
+                                <input type="text" value="PayDaily" placeholder="Enter store name">
+                            </div>
+                            <div class="form-group" style="grid-column: span 2;">
+                                <label>Store Address</label>
+                                <input type="text" value="Garchitorena, Camarines Sur" placeholder="Enter full address">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-group-footer">
+                        <button class="btn-primary" onclick="showToast('Store information saved!')">Save
+                            Changes</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preferences -->
+            <div class="settings-section-row">
+                <div class="settings-info">
+                    <h3>App Preferences</h3>
+                    <p>Customize your POS experience. Control auto-printing, dark mode, and low stock notifications.</p>
+                </div>
+                <div class="settings-group">
+                    <div class="toggle-row">
+                        <div class="toggle-info">
+                            <h4>Auto-Print Receipts</h4>
+                            <p>Automatically print a receipt after every completed sale.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="toggle-row">
+                        <div class="toggle-info">
+                            <h4>Dark Mode</h4>
+                            <p>Switch between light and dark themes for better visibility.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="darkModeToggle" onchange="toggleDarkMode(this.checked)">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="toggle-row">
+                        <div class="toggle-info">
+                            <h4>Low Stock Alerts</h4>
+                            <p>Get notified when a product's stock falls below 10 items.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Security -->
+            <div class="settings-section-row">
+                <div class="settings-info">
+                    <h3>Security</h3>
+                    <p>Update your admin password. Make sure to use a strong password to keep your store secure.</p>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-inner">
+                        <div class="settings-form-grid">
+                            <div class="form-group">
+                                <label>Current Password</label>
+                                <input type="password" placeholder="••••••••">
+                            </div>
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input type="password" placeholder="New password">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-group-footer">
+                        <button class="btn-primary" style="background:var(--danger-red);"
+                            onclick="showToast('Password updated.')">Update Password</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="height: 4rem;"></div>
+        </div>
+    </div>
+
+
+    <!-- ===================== VIEW 5: SITE MAP ===================== -->
+    <div id="sitemap-view" style="display:none;">
+        <div class="sitemap-bar">
+            <button class="btn-outline" onclick="showView('admin')"><i class="fa-solid fa-arrow-left"></i>
+                Dashboard</button>
+            <h1><i class="fa-solid fa-sitemap"></i> Site Map</h1>
+        </div>
+        <div class="sitemap-container">
+            <div class="sitemap-desc">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>How PayDaily screens connect. Flow starts at the Home page, passes through Login, then forks based
+                    on user role: Manager path opens the full admin dashboard, Staff path opens the POS screen
+                    directly.</span>
+            </div>
+            <div class="sitemap-wrapper">
+                <div class="sitemap-row">
+                    <div class="sitemap-node home-node">
+                        <i class="fa-solid fa-house"></i>
+                        <strong>Home Page</strong>
+                        <span>Landing / About</span>
+                    </div>
+                </div>
+                <div class="sitemap-arrow pulse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 5v14M5 12l7 7 7-7" />
+                    </svg>
+                </div>
+                <div class="sitemap-row">
+                    <div class="sitemap-node login-node">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <strong>Login Page</strong>
+                        <span>Role Selection + Auth</span>
+                    </div>
+                </div>
+                <div class="sitemap-arrow pulse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 5v14M5 12l7 7 7-7" />
+                    </svg>
+                    <span>Role determines path</span>
+                </div>
+                <div class="sitemap-branch-row">
+                    <div class="sitemap-branch-col">
+                        <div class="sitemap-branch-label manager-label"><i class="fa-solid fa-store"></i> Manager Path
+                        </div>
+                        <div class="sitemap-node manager-node">
+                            <i class="fa-solid fa-border-all"></i>
+                            <strong>Dashboard</strong>
+                            <span>KPIs, Charts, Overview</span>
+                        </div>
+                        <div class="sitemap-sub-row">
+                            <div class="sitemap-sub-node">
+                                <i class="fa-solid fa-boxes-stacked"></i>
+                                <strong>Inventory</strong>
+                                <span>INPUT</span>
+                            </div>
+                            <div class="sitemap-sub-node">
+                                <i class="fa-solid fa-file-invoice-dollar"></i>
+                                <strong>Transactions</strong>
+                                <span>PROCESS</span>
+                            </div>
+                            <div class="sitemap-sub-node">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                <strong>Sales Reports</strong>
+                                <span>OUTPUT</span>
+                            </div>
+                            <div class="sitemap-sub-node additional">
+                                <i class="fa-solid fa-users-gear"></i>
+                                <strong>User Mgmt</strong>
+                                <span>ADDITIONAL</span>
+                            </div>
+                            <div class="sitemap-sub-node additional">
+                                <i class="fa-solid fa-gear"></i>
+                                <strong>Settings</strong>
+                                <span>ADDITIONAL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sitemap-branch-divider"></div>
+                    <div class="sitemap-branch-col">
+                        <div class="sitemap-branch-label staff-label"><i class="fa-solid fa-id-badge"></i> Staff Path
+                        </div>
+                        <div class="sitemap-node staff-node">
+                            <i class="fa-solid fa-cash-register"></i>
+                            <strong>POS Screen</strong>
+                            <span>Process transactions</span>
+                        </div>
+                        <div class="sitemap-sub-row" style="justify-content:center;">
+                            <div class="sitemap-sub-node">
+                                <i class="fa-solid fa-receipt"></i>
+                                <strong>Receipt</strong>
+                                <span>OUTPUT</span>
+                            </div>
+                            <div class="sitemap-sub-node additional">
+                                <i class="fa-solid fa-gear"></i>
+                                <strong>Settings</strong>
+                                <span>ADDITIONAL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sitemap-legend">
+                <div class="legend-item"><span class="legend-dot input-dot"></span> INPUT: User enters data</div>
+                <div class="legend-item"><span class="legend-dot process-dot"></span> PROCESS: System handles logic
+                </div>
+                <div class="legend-item"><span class="legend-dot output-dot"></span> OUTPUT: Results displayed</div>
+                <div class="legend-item"><span class="legend-dot add-dot"></span> ADDITIONAL: Supporting features</div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===================== RECEIPT MODAL ===================== -->
+    <div id="receipt-modal" class="modal-overlay" style="display:none;">
+        <div class="receipt-card">
+            <div class="receipt-header">
+                <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;margin-bottom:0.5rem;">PAY DAILY
+                </h2>
+                <p style="font-size:0.85rem;margin-bottom:0.25rem;"> Garchitorena, Camarines Sur</p>
+                <div style="margin-top:1rem;font-size:0.85rem;display:flex;justify-content:space-between;">
+                    <span id="receipt-date"></span><span id="receipt-time"></span>
+                </div>
+                <div style="margin-top:0.25rem;font-size:0.85rem;">
+                    Receipt #: <span id="receipt-id"></span><br>
+                    Cashier: <span id="receipt-cashier"></span>
+                </div>
+            </div>
+            <table class="receipt-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th style="text-align:center;">Qty</th>
+                        <th style="text-align:right;">Amount</th>
+                    </tr>
+                </thead>
+                <tbody id="receipt-items-body"></tbody>
+            </table>
+            <div class="receipt-totals">
+                <div><span>Subtotal:</span><span id="receipt-subtotal"></span></div>
+                <div
+                    style="font-weight:bold;font-size:1.1rem;margin-top:0.5rem;border-top:1px dashed #ccc;padding-top:0.5rem;">
+                    <span>TOTAL:</span><span id="receipt-total"></span>
+                </div>
+                <div style="margin-top:0.5rem;"><span>Cash:</span><span id="receipt-cash"></span></div>
+                <div style="font-weight:bold;color:#059669;font-size:1.05rem;"><span>Change:</span><span
+                        id="receipt-change"></span></div>
+            </div>
+            <p style="text-align:center;font-size:0.85rem;margin-bottom:1.5rem;">Thank you for your purchase!</p>
+            <div class="receipt-actions">
+                <button class="btn-outline" style="flex:1;background:#fff;" onclick="closeReceipt()"><i
+                        class="fa-solid fa-arrow-left"></i> New Sale</button>
+                <button class="btn-primary" style="flex:1;" onclick="window.print()"><i class="fa-solid fa-print"></i>
+                    Print</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADD PRODUCT MODAL -->
+    <div id="add-product-modal" class="modal-overlay" style="display:none;">
+        <div class="form-modal-card">
+            <h3 class="settings-section-title" style="margin-top:0;">Add New Product</h3>
+            <form id="addProductForm">
+                <div class="settings-form-grid">
+                    <div class="form-group" style="grid-column:span 2;"><label>Product Name</label><input type="text"
+                            id="newProdName" required></div>
+                    <div class="form-group"><label>SKU (Optional)</label><input type="text" id="newProdSku"></div>
+                    <div class="form-group"><label>Category</label>
+                        <input type="text" id="newProdCat" list="cat-list" required>
+                    </div>
+                    <div class="form-group"><label>Price (₱)</label><input type="number" id="newProdPrice" step="0.01"
+                            required></div>
+                    <div class="form-group"><label>Initial Stock</label><input type="number" id="newProdStock" required>
+                    </div>
+                    <div class="form-group" style="grid-column:span 2;">
+                        <label>Product Image (Optional)</label>
+                        <input type="file" id="newProdImageFile" accept="image/*" style="display:none;"
+                            onchange="previewSelectedImage(this, 'newProdImagePreview')">
+                        <div class="image-upload-zone" onclick="document.getElementById('newProdImageFile').click()">
+                            <div id="newProdImagePreview" class="image-upload-preview">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>Click to select product image file</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display:flex;justify-content:flex-end;gap:1rem;margin-top:1.5rem;">
+                    <button type="button" class="btn-outline" style="flex:none;width:auto;"
+                        onclick="closeAddProductModal()">Cancel</button>
+                    <button type="submit" class="btn-primary" style="width:auto;">Save Product</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADD USER MODAL -->
+    <div id="add-user-modal" class="modal-overlay" style="display:none;">
+        <div class="form-modal-card">
+            <h3 class="settings-section-title" style="margin-top:0;">Add New User</h3>
+            <form id="addUserForm">
+                <div class="settings-form-grid" style="display:flex;flex-direction:column;gap:1rem;">
+                    <div class="form-group" style="margin-bottom:0;"><label>Full Name</label><input type="text"
+                            id="newUserName" required></div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Username</label><input type="text"
+                            id="newUserUsername" required></div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Role</label>
+                        <select id="newUserRole">
+                            <option>Staff</option>
+                            <option>Manager</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Password</label><input type="password"
+                            id="newUserPass" required></div>
+                </div>
+                <div style="display:flex;justify-content:flex-end;gap:1rem;margin-top:1.5rem;">
+                    <button type="button" class="btn-outline" style="flex:none;width:auto;"
+                        onclick="closeAddUserModal()">Cancel</button>
+                    <button type="submit" class="btn-primary" style="width:auto;">Add User</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- EDIT PRODUCT MODAL -->
+    <div id="editProductModal" class="modal-overlay" style="display:none;">
+        <div class="form-modal-card">
+            <h3 class="settings-section-title" style="margin-top:0;">Edit Product</h3>
+            <form id="editProductForm">
+                <div class="settings-form-grid">
+                    <div class="form-group" style="grid-column:span 2;"><label>Product Name</label><input type="text"
+                            id="editProdName" required></div>
+                    <div class="form-group"><label>SKU (Optional)</label><input type="text" id="editProdSku"></div>
+                    <div class="form-group"><label>Category</label>
+                        <input type="text" id="editProdCat" list="cat-list" required>
+                    </div>
+                    <div class="form-group"><label>Price (₱)</label><input type="number" id="editProdPrice" step="0.01"
+                            required></div>
+                    <div class="form-group"><label>Stock Level</label><input type="number" id="editProdStock" required>
+                    </div>
+                    <div class="form-group" style="grid-column:span 2;">
+                        <label>Product Image (Optional)</label>
+                        <input type="file" id="editProdImageFile" accept="image/*" style="display:none;"
+                            onchange="previewSelectedImage(this, 'editProdImagePreview')">
+                        <div class="image-upload-zone" onclick="document.getElementById('editProdImageFile').click()">
+                            <div id="editProdImagePreview" class="image-upload-preview">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>Click to change product image file</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display:flex;justify-content:flex-end;gap:1rem;margin-top:1.5rem;">
+                    <button type="button" class="btn-outline" style="flex:none;width:auto;"
+                        onclick="closeEditModal()">Cancel</button>
+                    <button type="submit" class="btn-primary" style="width:auto;">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- EDIT USER MODAL -->
+    <div id="editUserModal" class="modal-overlay" style="display:none;">
+        <div class="form-modal-card">
+            <h3 class="settings-section-title" style="margin-top:0;">Edit User</h3>
+            <form id="editUserForm">
+                <div class="settings-form-grid" style="display:flex;flex-direction:column;gap:1rem;">
+                    <div class="form-group" style="margin-bottom:0;"><label>Full Name</label><input type="text"
+                            id="editUserName" required></div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Username</label><input type="text"
+                            id="editUserUsername" required></div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Role</label>
+                        <select id="editUserRole">
+                            <option>Staff</option>
+                            <option>Manager</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;"><label>Status</label>
+                        <select id="editUserStatus">
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+                </div>
+                <div style="display:flex;justify-content:flex-end;gap:1rem;margin-top:1.5rem;">
+                    <button type="button" class="btn-outline" style="flex:none;width:auto;"
+                        onclick="closeEditUserModal()">Cancel</button>
+                    <button type="submit" class="btn-primary" style="width:auto;">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+<!-- DYNAMIC DATALIST FOR CATEGORIES -->
+<datalist id="cat-list"></datalist>
+
+<!-- EXPORT MODAL -->
+<div id="exportModal" class="modal-overlay" style="display:none;">
+  <div class="receipt-card export-modal-card">
+<div class="export-modal-header">
+  <div class="export-modal-title">
+    <i class="fa-solid fa-download"></i>
+    <span id="exportTitle">Export Data</span>
+  </div>
+  <button class="btn-icon" onclick="closeExportModal()" title="Close">
+    <i class="fa-solid fa-times"></i>
+  </button>
+</div>
+    
+    <div class="export-modal-body">
+      <label class="export-label">Select Date Range</label>
+      <select id="exportRangeSelect" onchange="toggleExportDateInputs()" class="export-select">
+        <option value="today">Today</option>
+        <option value="yesterday">Yesterday</option>
+        <option value="week">This Week (Mon-Sun)</option>
+        <option value="lastweek">Last Week</option>
+        <option value="month">This Month</option>
+        <option value="lastmonth">Last Month</option>
+        <option value="custom">Custom Range</option>
+      </select>
+      
+      <div id="customDateInputs" class="custom-date-inputs">
+        <div class="date-input-group">
+          <label class="date-label">From</label>
+          <input type="date" id="exportFromDate" class="date-input">
+        </div>
+        <div class="date-input-group">
+          <label class="date-label">To</label>
+          <input type="date" id="exportToDate" class="date-input">
+        </div>
+      </div>
+    </div>
+    
+    <div class="export-modal-actions">
+      <button class="btn-outline" onclick="closeExportModal()">Cancel</button>
+      <button class="btn-primary" onclick="confirmExport()">
+        <i class="fa-solid fa-file-csv"></i>
+        <span id="exportBtnText">Export CSV</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

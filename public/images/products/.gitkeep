@@ -1,0 +1,3 @@
+# This file is used to keep the products directory tracked in Git.
+# You can place your product images (e.g. backpack.png, schoolsupplies.png) in this folder
+# and reference them in the POS / Inventory dashboard as "images/products/filename.png"
